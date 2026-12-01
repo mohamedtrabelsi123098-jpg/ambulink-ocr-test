@@ -1,0 +1,8 @@
+# + Tesseract 5 installé sur le système avec les modèles fra, ara, eng
+#   Ubuntu : sudo apt install tesseract-ocr tesseract-ocr-fra tesseract-ocr-ara
+#   Windows : https://github.com/UB-Mannheim/tesseract/wiki (cocher French + Arabic)
+pytesseract>=0.3.10
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0   # avec libraqm pour le rendu de l'arabe (inclus dans les wheels officielles)
+rapidfuzz>=3.0
